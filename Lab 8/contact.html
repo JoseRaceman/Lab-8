@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Share Your Recipe | El Sabor de México</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-chili">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="index.html">El Sabor de México</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">Our Tacos</a></li>
+        <li class="nav-item"><a class="nav-link active" href="contact.html">Share Your Recipe</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="container mt-4">
+  <h2 class="text-center">Share Your Favorite Taco Recipe</h2>
+
+  <div class="mb-4 text-center">
+    <img src="Pictures/Ratatouille.jpg" class="img-fluid rounded img" alt="Recipe">
+  </div>
+
+  <form action="#" method="post">
+    <div class="mb-3">
+      <label for="name" class="form-label">Your Name</label>
+      <input type="text" class="form-control" id="name" name="name" placeholder="Enter your name" required>
+    </div>
+    <div class="mb-3">
+      <label for="email" class="form-label">Email Address</label>
+      <input type="email" class="form-control" id="email" name="email" placeholder="name@example.com" required>
+    </div>
+    <div class="mb-3">
+      <label for="dish" class="form-label">Type of Taco</label>
+      <input type="text" class="form-control" id="dish" name="dish" placeholder="e.g. Carne Asada Tacos" required>
+    </div>
+    <div class="mb-3">
+      <label for="message" class="form-label">Your Recipe or Story</label>
+      <textarea class="form-control" id="message" name="message" rows="4" placeholder="Share your recipe or taco story..." required></textarea>
+    </div>
+    <button type="submit" class="btn btn-success">Submit Recipe</button>
+  </form>
+</div>
+<script>
+  document.querySelector("form").addEventListener("submit", function(event) {
+    event.preventDefault();
+    alert("Your recipe has been submitted!");
+  });
+</script>
+<footer class="bg-dark text-white text-center mt-5 p-4">
+  <p class="mb-1">123 Calle del Sabor, Chicago, IL</p>
+  <p class="mb-1">Open Daily: 11am – 9pm</p>
+  <p class="mb-0">Call us: (312) 555-TACO</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

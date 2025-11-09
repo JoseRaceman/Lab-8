@@ -1,0 +1,110 @@
+/* Base styling */
+body {
+  background-color: #fff8f0; /* tortilla beige */
+  color: #3e2f1c; /* dark brown text */
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #8b0000 ; /* deep chili red */
+  border-bottom: 4px solid #ffd700; /* golden accent */
+}
+.bg-chili {
+  background-color: #b30000; /* vibrant chili red */
+}
+.navbar-brand,
+.nav-link {
+  color: #fff; /* White*/
+}
+
+.nav-link:hover {
+  color: #ffd700;/* golden yellow on hover */
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: #d2691e; /* spicy orange */
+  border-color: #d2691e; /* spicy orange */
+}
+
+.btn-primary:hover {
+  background-color: #a0522d; /* deep orange */
+  border-color: #a0522d;/* deep orange */
+}
+
+.btn-secondary {
+  background-color: #6c757d; /* gray */
+  border-color: #6c757d;/* gray*/
+}
+
+.btn-secondary:hover {
+  background-color: #5a6268; /* dark gray */
+  border-color: #545b62;/* darker accent */
+}
+
+.btn-success {
+  background-color: #228b22; /* forest green */
+  border-color: #228b22;/* forest green */
+}
+
+.btn-success:hover {
+  background-color: #1e7e1e; /* deep green*/
+  border-color: #1c751c;/* deeper green*/
+}
+
+/* Progress bars */
+.progress-bar.bg-danger {
+  background-color: #b22222; /* firebrick red */
+}
+
+.progress-bar.bg-success {
+  background-color: #228b22; /* forest green */
+}
+
+.progress-bar.bg-warning {
+  background-color: #ffcc00; /* corn yellow */
+}
+
+/* Modal */
+.modal-content {
+  background-color: #fff8f0; /* soft beige */
+  border: 2px solid #d2691e;/* spicy orange*/
+  box-shadow: 0 0 10px rgba(210, 105, 30, 0.3); /* spicy glow */
+}
+
+/* List group */
+.list-group-item {
+  background-color: #fdf6f0; /* soft beige*/
+  border-color: #e0cfc0;/* light brown*/
+  color: #3e2f1c;/* dark brown*/
+}
+
+.list-group-item:hover {
+  background-color: #ffe4c4; /* light tortilla */
+}
+
+/* Images */
+img {
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(139, 0, 0, 0.2); /* chili glow */
+  border: 3px solid #ffd700; /* golden accent*/
+}
+
+/* Headings */
+h1, h2, h4 {
+  color: #8b0000;/* chili red*/
+  text-align: center;
+  font-family: 'Lobster', cursive;
+  margin-bottom: 20px;
+}
+/* Image sizing */
+.img {
+  width: 100%;
+  max-width: 500px;
+  height: 300px;
+  object-fit: cover;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}

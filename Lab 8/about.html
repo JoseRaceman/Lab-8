@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>El Sabor de México | Our Tacos</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-chili">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="index.html">El Sabor de México</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link active" href="about.html">Our Tacos</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Share Your Recipe</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="container mt-4">
+  <h2>Tacos al Pastor & Carne Asada</h2>
+  <p class="text-center">Two Mexican classics that represent the best of culinary tradition: flavor, history, and passion.</p>
+
+  <h3 class="text-center mt-4">Tacos al Pastor</h3>
+  <img src="Pictures/TacosdelAlPastor.jpg" class="img-fluid rounded img" alt="Tacos al Pastor">
+  <div class="text-center mb-4">
+    <button class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#pastorModal">View Recipe</button>
+  </div>
+
+  <div class="modal fade" id="pastorModal" tabindex="-1">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header"><h5 class="modal-title">Tacos al Pastor Recipe</h5></div>
+        <div class="modal-body">
+          <p>Pork marinated with achiote, pineapple, and spices, cooked on a vertical spit and served on corn tortillas with cilantro, onion, and salsa.</p>
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-dark" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <h3 class="text-center mt-4">Carne Asada Tacos</h3>
+  <img src="Pictures/TacosdeCarneAsada.jpg" class="img-fluid rounded img" alt="Carne Asada Tacos">
+  <div class="text-center mb-4">
+    <button class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#asadaModal">View Recipe</button>
+  </div>
+
+  <div class="modal fade" id="asadaModal" tabindex="-1">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header"><h5 class="modal-title">Carne Asada Recipe</h5></div>
+        <div class="modal-body">
+          <p>Grilled beef seasoned with garlic and lime, served on warm tortillas with guacamole, onion, and red salsa.</p>
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-dark" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="mt-4">
+    <h4 class="text-center">Our Specialties</h4>
+    <ul class="list-group">
+      <li class="list-group-item">Tacos al Pastor</li>
+      <li class="list-group-item">Carne Asada Tacos</li>
+    </ul>
+  </div>
+</div>
+
+<footer class="bg-dark text-white text-center mt-5 p-4">
+  <p class="mb-1">123 Calle del Sabor, Chicago, IL</p>
+  <p class="mb-1">Open Daily: 11am – 9pm</p>
+  <p class="mb-0">Call us: (312) 555-TACO</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
